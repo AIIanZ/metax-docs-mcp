@@ -1,0 +1,2018 @@
+{
+  "started_at": "20261222T073238.203525Z",
+  "published": true,
+  "run_directory": ".data/refresh/20261222T073238.203525Z",
+  "previous_attempts": [
+    {},
+    {}
+  ],
+  "resumed_at": [
+    "20261223T025101.548692Z",
+    "20261223T030506.782987Z"
+  ],
+  "counts": {
+    "docker": 14,
+    "github": 65646,
+    "official": 97
+  },
+  "before_counts": {
+    "docker": 14,
+    "github": 57279,
+    "official": 89
+  },
+  "changes": {
+    "added": 9543,
+    "removed": 1168,
+    "updated": 13527,
+    "body_changed": 5918,
+    "metadata_or_revision_only": 7609
+  },
+  "backup": ".data/index.previous.sqlite3",
+  "finished_at": "2026-12-23T03:39:40.477191+00:00",
+  "date": "2026-12-21",
+  "source_config": "examples/sources.json",
+  "columns": [
+    "source",
+    "repository",
+    "version",
+    "revision",
+    "count"
+  ],
+  "before": [
+    [
+      "docker",
+      "",
+      "3.10.1",
+      "",
+      5
+    ],
+    [
+      "docker",
+      "",
+      "3.5.3.x",
+      "",
+      5
+    ],
+    [
+      "docker",
+      "",
+      "3.7.0",
+      "",
+      1
+    ],
+    [
+      "docker",
+      "",
+      "3.7.2",
+      "",
+      1
+    ],
+    [
+      "docker",
+      "",
+      "3.8.0",
+      "",
+      1
+    ],
+    [
+      "docker",
+      "",
+      "3.9.0",
+      "",
+      1
+    ],
+    [
+      "github",
+      "MetaX-MACA/3FS",
+      "main",
+      "c450ee0cf7b422c53337d585a314c7a6b66405ff",
+      1222
+    ],
+    [
+      "github",
+      "MetaX-MACA/AI4S-Framework",
+      "main",
+      "765f9ee3735a225681bd2fc938807a42865c3246",
+      14
+    ],
+    [
+      "github",
+      "MetaX-MACA/AIModels",
+      "master",
+      "e0675295f7b6c8f77f9f015bdf83ba59263b2b00",
+      25
+    ],
+    [
+      "github",
+      "MetaX-MACA/Autonomous_Driving_Simulation",
+      "master",
+      "700c4c6f2a19f3e3ece7095fe3f7f9ca0577813f",
+      48
+    ],
+    [
+      "github",
+      "MetaX-MACA/DeepEP",
+      "main",
+      "3885404ffb31a3d9cbd238aa1a366408881bb069",
+      29
+    ],
+    [
+      "github",
+      "MetaX-MACA/DocFlowAI",
+      "main",
+      "ffa0c17b2b9301ed4981efdc52fa8ed02a4f0280",
+      50
+    ],
+    [
+      "github",
+      "MetaX-MACA/EarthScience",
+      "main",
+      "8a629babc0042c8abc12f47386ea4e1f9f489906",
+      31
+    ],
+    [
+      "github",
+      "MetaX-MACA/Embodied_AI_Simulation",
+      "main",
+      "fd1c3618c428dba546d0819c6e5cd96412b6dc92",
+      402
+    ],
+    [
+      "github",
+      "MetaX-MACA/FlashMLA",
+      "main",
+      "b246af19465084b1a97d4de480c3ea0c1b356e4c",
+      606
+    ],
+    [
+      "github",
+      "MetaX-MACA/GeoScience",
+      "main",
+      "21b741480c04b0cd055efde6d3867a7c18d6b7f2",
+      4
+    ],
+    [
+      "github",
+      "MetaX-MACA/LMCache",
+      "dev",
+      "f08bf165d8f3ff7fc87e3f10d946bf283bccea67",
+      2008
+    ],
+    [
+      "github",
+      "MetaX-MACA/LifeScience",
+      "main",
+      "1bfa13e3dde50c2b9881cc4563f28f311feba177",
+      22
+    ],
+    [
+      "github",
+      "MetaX-MACA/MXDeepEP",
+      "main",
+      "5ce9cce6efc06f2596b8f395e5cae3c78494699a",
+      59
+    ],
+    [
+      "github",
+      "MetaX-MACA/Materials",
+      "main",
+      "85ac43d1b323c8b148cf44a1655f6e46244aad81",
+      14
+    ],
+    [
+      "github",
+      "MetaX-MACA/McFlashInfer",
+      "master",
+      "4d23f89fab846c48f40dc096a90fcb2b3ea3e006",
+      205
+    ],
+    [
+      "github",
+      "MetaX-MACA/MedicalImage",
+      "main",
+      "aec1304bd33b9870b5b3d232c6a22edf2418ffc2",
+      10
+    ],
+    [
+      "github",
+      "MetaX-MACA/MetaX-MACA.github.io",
+      "main",
+      "",
+      1
+    ],
+    [
+      "github",
+      "MetaX-MACA/Mooncake",
+      "main",
+      "3e626f202eeeabf6ee542f43f07e2e9b1f43068b",
+      2014
+    ],
+    [
+      "github",
+      "MetaX-MACA/Onnxruntime",
+      "2.25.2",
+      "1acd81ff2d0179530d6428361cdba6429a9df62e",
+      11
+    ],
+    [
+      "github",
+      "MetaX-MACA/Physics",
+      "main",
+      "7eea5c30ae6a6edc9020d1bb25e3727c54dd4de0",
+      91
+    ],
+    [
+      "github",
+      "MetaX-MACA/QuickGuide",
+      "main",
+      "2f0de6f75160297464ffeb0d1218f0a35aee9baf",
+      2
+    ],
+    [
+      "github",
+      "MetaX-MACA/TileKernels-Metax",
+      "dev",
+      "0266ab740980de7dc03a828b8259cd73d100c2eb",
+      125
+    ],
+    [
+      "github",
+      "MetaX-MACA/TileOPs-Metax",
+      "dev",
+      "916221870e092fff9c2219ef7d15f2e52299e141",
+      959
+    ],
+    [
+      "github",
+      "MetaX-MACA/VirtualHuman",
+      "main",
+      "b3b17551d007e06441c1a8f22c7c1fc96e5ed411",
+      18
+    ],
+    [
+      "github",
+      "MetaX-MACA/fio",
+      "master",
+      "a7677c8fd60e623298a102c1908ebc204383a418",
+      442
+    ],
+    [
+      "github",
+      "MetaX-MACA/flashattn",
+      "2.25.2",
+      "8f279843ce18cb5c1c9e695267e28060d0b6273c",
+      1069
+    ],
+    [
+      "github",
+      "MetaX-MACA/go-mxsml",
+      "main",
+      "a68fddadc6c24c1de3bb4c2b5cfdd8e926168ec2",
+      33
+    ],
+    [
+      "github",
+      "MetaX-MACA/goutils",
+      "main",
+      "126b07f3969b043b288e1bd2527f61a0b43029d1",
+      9
+    ],
+    [
+      "github",
+      "MetaX-MACA/gpuBenchmark",
+      "main",
+      "c036397faf50b02173820f4ceba61771c473c181",
+      58
+    ],
+    [
+      "github",
+      "MetaX-MACA/hpc_warp",
+      "releases/v1.8.1",
+      "31e8a0fc28a8341e9897876f6c7c52034e54abe0",
+      623
+    ],
+    [
+      "github",
+      "MetaX-MACA/maca-samples",
+      "main",
+      "e6de14cc4d9248768d066a1475450ed7705fd766",
+      71
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcApex",
+      "2.25.2",
+      "661cf0c448846cc8df015e5b5470f94e0f57596c",
+      491
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcEigen",
+      "main",
+      "9744cce049b0f920e7b9186b3ce64cdf40d93519",
+      1693
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcFaiss",
+      "1.10.0-maca",
+      "de1bd6d5a044f1ee2bfc4bd80ec1af79007c7dcb",
+      762
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcFlashMLA",
+      "main",
+      "c2dbf6e9328f839b96970662e6ec379b6d79d6c8",
+      602
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcPytorch",
+      "2.4",
+      "b3db5eed6a6e330133cd3d4b173f8da392aa6bcb",
+      10673
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcSolver",
+      "2.25.2",
+      "dcb780f08d24dabe53c877c20c14c3869b42900b",
+      333
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcSparse",
+      "2.25.2",
+      "d4639412981e3d889e30d12928443813f62a6667",
+      178
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcTVM",
+      "dev",
+      "f289b769f7ec6723695d2bcc0f9d56629392837a",
+      3281
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcTlass",
+      "2.20.2",
+      "3d125cdd2ae265d6f76c5f5ac3d2cadcd2bfb47d",
+      399
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcTriton",
+      "3.0",
+      "7dd407c26568fceaca44cb894138e5202d369805",
+      453
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcXformer",
+      "2.22.0",
+      "aef88de756194e077460a1c8b8b341baa429259a",
+      1367
+    ],
+    [
+      "github",
+      "MetaX-MACA/mccl-nccl",
+      "2.20.5",
+      "157bc6bb8bc7dd74fb560cd66932356e927e2834",
+      239
+    ],
+    [
+      "github",
+      "MetaX-MACA/mccl_tests",
+      "main",
+      "1e44d4af1b177f2ab9e23bdd0b393ad757d08f4e",
+      36
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcdf",
+      "2.1.9-maca",
+      "2506d320cceac4bc7cb269df3c6c2325daa2703e",
+      2186
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcfile-python",
+      "mx-dev",
+      "73c2d215ee417b68810e1426080dff6e4029276f",
+      15
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcoplib",
+      "main",
+      "39511c53f37e309128284b5fd0097cbe3ee721de",
+      1800
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcpy",
+      "2.1.9-maca",
+      "c273c920f2884d4defd18df42f69e0e03ffe214c",
+      1050
+    ],
+    [
+      "github",
+      "MetaX-MACA/metax-ai4s",
+      "main",
+      "1f07504e9ea6621eab3f9853e94c734240ff64c2",
+      2
+    ],
+    [
+      "github",
+      "MetaX-MACA/metax-lifescience-toolkit",
+      "main",
+      "171c2c3ede478132b91527e4d87b44f6b0500dbe",
+      42
+    ],
+    [
+      "github",
+      "MetaX-MACA/modelzoo",
+      "main",
+      "05203e4e512f258df343400b453b31d72abbe873",
+      155
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxCuco",
+      "2.1.9-maca",
+      "a7d19206f21b2e5aa52b8768dc0a129fcd6b241d",
+      78
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxDlrover",
+      "0.4.0-maca",
+      "0a916cd6268a8efe89e83684a4b042fa9a532c9d",
+      754
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxExporter",
+      "main",
+      "99fc48a1c1509e7fc7eefac8d334a7f0547adb0b",
+      45
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxFIO",
+      "main",
+      "94901440125d892131a4e41cd3967d13a6ebd043",
+      407
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxJitify",
+      "jitify2",
+      "2d79aa343fe4ab0252d7a3e3f53f51ad78f2d0fc",
+      19
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxNumbax",
+      "2.1.9-maca",
+      "ed64f03c9e663f4819b700abd50ad40537200f39",
+      931
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxRmmx",
+      "2.1.9-maca",
+      "db28ba47de810bfa99148f43a8ddff5915870cc5",
+      181
+    ],
+    [
+      "github",
+      "MetaX-MACA/op_optimization",
+      "master",
+      "67875de0d2f159f7380ad6471a34bf8c6551a8f1",
+      6
+    ],
+    [
+      "github",
+      "MetaX-MACA/ppl.llm.serving",
+      "2.20.2",
+      "32a371acb703b71f8b5d983b39188264365ef838",
+      3276
+    ],
+    [
+      "github",
+      "MetaX-MACA/pymxsml",
+      "main",
+      "001080bc04a6307df3e2263ae5ce33a534e4a2cd",
+      10
+    ],
+    [
+      "github",
+      "MetaX-MACA/sglang",
+      "release/v0.5.22",
+      "dab234654b0630d30c7041d0239154188b20c35c",
+      10447
+    ],
+    [
+      "github",
+      "MetaX-MACA/simple-jenkins-githubaction",
+      "main",
+      "0da90053f3e389d520ded677b07d29ff9a4f3ddb",
+      5
+    ],
+    [
+      "github",
+      "MetaX-MACA/vLLM-metax",
+      "master",
+      "02de88f4cbfa8904c411b3835b37b363afebe405",
+      1479
+    ],
+    [
+      "github",
+      "MetaX-MACA/verl-metax",
+      "main",
+      "b39f7ce49014b605369344287896849a8457a76f",
+      101
+    ],
+    [
+      "github",
+      "MetaX-MACA/vllm-omni-metax",
+      "main",
+      "c5cf4bad36c7d51b1ae3ba7e5ce731e0f8f716eb",
+      86
+    ],
+    [
+      "github",
+      "bytedance-seed/triton-distributed",
+      "main",
+      "5faca681ba50fd6ac5fc7e99db6b885cdd0add2b",
+      1324
+    ],
+    [
+      "github",
+      "tile-ai/tilelang-metax",
+      "dev",
+      "d0232872e3c748f99ef81cd64200a5bcdb55955a",
+      2098
+    ],
+    [
+      "official",
+      "",
+      "3.10.2",
+      "",
+      54
+    ],
+    [
+      "official",
+      "",
+      "3.8.0.x",
+      "",
+      16
+    ],
+    [
+      "official",
+      "",
+      "4.0.1",
+      "",
+      19
+    ]
+  ],
+  "after": [
+    [
+      "docker",
+      "",
+      "3.10.3",
+      "",
+      5
+    ],
+    [
+      "docker",
+      "",
+      "3.5.3.x",
+      "",
+      5
+    ],
+    [
+      "docker",
+      "",
+      "3.7.0",
+      "",
+      1
+    ],
+    [
+      "docker",
+      "",
+      "3.7.2",
+      "",
+      1
+    ],
+    [
+      "docker",
+      "",
+      "3.8.0",
+      "",
+      1
+    ],
+    [
+      "docker",
+      "",
+      "3.9.0",
+      "",
+      1
+    ],
+    [
+      "github",
+      "MetaX-MACA/3FS",
+      "main",
+      "c450ee0cf7b422c53337d585a314c7a6b66405ff",
+      1222
+    ],
+    [
+      "github",
+      "MetaX-MACA/AI4S-Framework",
+      "main",
+      "765f9ee3735a225681bd2fc938807a42865c3246",
+      14
+    ],
+    [
+      "github",
+      "MetaX-MACA/AIModels",
+      "master",
+      "e0675295f7b6c8f77f9f015bdf83ba59263b2b00",
+      25
+    ],
+    [
+      "github",
+      "MetaX-MACA/Autonomous_Driving_Simulation",
+      "master",
+      "700c4c6f2a19f3e3ece7095fe3f7f9ca0577813f",
+      48
+    ],
+    [
+      "github",
+      "MetaX-MACA/CV-CUDA",
+      "0.16.0",
+      "7d46c5b85a48b37dcd91cf3549284ae464f7d301",
+      1324
+    ],
+    [
+      "github",
+      "MetaX-MACA/DeepEP",
+      "main",
+      "3885404ffb31a3d9cbd238aa1a366408881bb069",
+      29
+    ],
+    [
+      "github",
+      "MetaX-MACA/DocFlowAI",
+      "main",
+      "ffa0c17b2b9301ed4981efdc52fa8ed02a4f0280",
+      50
+    ],
+    [
+      "github",
+      "MetaX-MACA/EarthScience",
+      "main",
+      "8a629babc0042c8abc12f47386ea4e1f9f489906",
+      31
+    ],
+    [
+      "github",
+      "MetaX-MACA/Embodied_AI_Simulation",
+      "main",
+      "fd1c3618c428dba546d0819c6e5cd96412b6dc92",
+      402
+    ],
+    [
+      "github",
+      "MetaX-MACA/FlashMLA",
+      "main",
+      "b246af19465084b1a97d4de480c3ea0c1b356e4c",
+      606
+    ],
+    [
+      "github",
+      "MetaX-MACA/GeoScience",
+      "main",
+      "21b741480c04b0cd055efde6d3867a7c18d6b7f2",
+      4
+    ],
+    [
+      "github",
+      "MetaX-MACA/LMCache",
+      "dev",
+      "f08bf165d8f3ff7fc87e3f10d946bf283bccea67",
+      2008
+    ],
+    [
+      "github",
+      "MetaX-MACA/LifeScience",
+      "main",
+      "1bfa13e3dde50c2b9881cc4563f28f311feba177",
+      22
+    ],
+    [
+      "github",
+      "MetaX-MACA/MXDeepEP",
+      "main",
+      "5ce9cce6efc06f2596b8f395e5cae3c78494699a",
+      59
+    ],
+    [
+      "github",
+      "MetaX-MACA/Materials",
+      "main",
+      "6a16d92de2c5be6b95d0ca3eb8685356f24a3951",
+      15
+    ],
+    [
+      "github",
+      "MetaX-MACA/McFlashInfer",
+      "master",
+      "4d23f89fab846c48f40dc096a90fcb2b3ea3e006",
+      205
+    ],
+    [
+      "github",
+      "MetaX-MACA/MedicalImage",
+      "main",
+      "59e6f8654aca65b65d3e97949328398347cd0719",
+      10
+    ],
+    [
+      "github",
+      "MetaX-MACA/MetaX-MACA.github.io",
+      "main",
+      "",
+      1
+    ],
+    [
+      "github",
+      "MetaX-MACA/Mooncake",
+      "main",
+      "3e626f202eeeabf6ee542f43f07e2e9b1f43068b",
+      2014
+    ],
+    [
+      "github",
+      "MetaX-MACA/Onnxruntime",
+      "2.25.2",
+      "1acd81ff2d0179530d6428361cdba6429a9df62e",
+      11
+    ],
+    [
+      "github",
+      "MetaX-MACA/Physics",
+      "main",
+      "c665b627d3da797f7da49087f8c87f2a38f8d3e8",
+      107
+    ],
+    [
+      "github",
+      "MetaX-MACA/QuickGuide",
+      "main",
+      "2f0de6f75160297464ffeb0d1218f0a35aee9baf",
+      2
+    ],
+    [
+      "github",
+      "MetaX-MACA/TileKernels-Metax",
+      "dev",
+      "0266ab740980de7dc03a828b8259cd73d100c2eb",
+      125
+    ],
+    [
+      "github",
+      "MetaX-MACA/TileOPs-Metax",
+      "dev",
+      "916221870e092fff9c2219ef7d15f2e52299e141",
+      959
+    ],
+    [
+      "github",
+      "MetaX-MACA/VirtualHuman",
+      "main",
+      "b3b17551d007e06441c1a8f22c7c1fc96e5ed411",
+      18
+    ],
+    [
+      "github",
+      "MetaX-MACA/fio",
+      "master",
+      "aadd05103f696888ecbcbe16e91d227052d32fe7",
+      443
+    ],
+    [
+      "github",
+      "MetaX-MACA/flashattn",
+      "2.25.2",
+      "8f279843ce18cb5c1c9e695267e28060d0b6273c",
+      1069
+    ],
+    [
+      "github",
+      "MetaX-MACA/go-mxsml",
+      "main",
+      "a68fddadc6c24c1de3bb4c2b5cfdd8e926168ec2",
+      33
+    ],
+    [
+      "github",
+      "MetaX-MACA/goutils",
+      "main",
+      "126b07f3969b043b288e1bd2527f61a0b43029d1",
+      9
+    ],
+    [
+      "github",
+      "MetaX-MACA/gpuBenchmark",
+      "main",
+      "c036397faf50b02173820f4ceba61771c473c181",
+      58
+    ],
+    [
+      "github",
+      "MetaX-MACA/hpc_warp",
+      "releases/v1.8.1",
+      "31e8a0fc28a8341e9897876f6c7c52034e54abe0",
+      623
+    ],
+    [
+      "github",
+      "MetaX-MACA/maca-samples",
+      "main",
+      "e6de14cc4d9248768d066a1475450ed7705fd766",
+      71
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcApex",
+      "2.25.2",
+      "661cf0c448846cc8df015e5b5470f94e0f57596c",
+      491
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcAudio",
+      "2.4.1_release3.8.0",
+      "8c1434272e959e10a16755086611e8fb1eb97f56",
+      785
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcEigen",
+      "main",
+      "9744cce049b0f920e7b9186b3ce64cdf40d93519",
+      1693
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcFaiss",
+      "1.10.0-maca",
+      "de1bd6d5a044f1ee2bfc4bd80ec1af79007c7dcb",
+      762
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcFlashMLA",
+      "main",
+      "c2dbf6e9328f839b96970662e6ec379b6d79d6c8",
+      602
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcPytorch",
+      "2.4",
+      "b3db5eed6a6e330133cd3d4b173f8da392aa6bcb",
+      10673
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcSolver",
+      "2.25.2",
+      "dcb780f08d24dabe53c877c20c14c3869b42900b",
+      333
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcSparse",
+      "2.25.2",
+      "d4639412981e3d889e30d12928443813f62a6667",
+      178
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcTVM",
+      "dev",
+      "f289b769f7ec6723695d2bcc0f9d56629392837a",
+      3281
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcTlass",
+      "2.20.2",
+      "3d125cdd2ae265d6f76c5f5ac3d2cadcd2bfb47d",
+      399
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcTriton",
+      "3.0",
+      "7dd407c26568fceaca44cb894138e5202d369805",
+      453
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcVision",
+      "0.25.0_release3.8.0",
+      "44122aeb76f05303f0b766e8914b327c2214c1b3",
+      586
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcXformer",
+      "2.22.0",
+      "aef88de756194e077460a1c8b8b341baa429259a",
+      1367
+    ],
+    [
+      "github",
+      "MetaX-MACA/mccl-nccl",
+      "2.20.5",
+      "157bc6bb8bc7dd74fb560cd66932356e927e2834",
+      239
+    ],
+    [
+      "github",
+      "MetaX-MACA/mccl_tests",
+      "main",
+      "1e44d4af1b177f2ab9e23bdd0b393ad757d08f4e",
+      36
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcdf",
+      "2.1.9-maca",
+      "2506d320cceac4bc7cb269df3c6c2325daa2703e",
+      2186
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcfile-python",
+      "mx-dev",
+      "73c2d215ee417b68810e1426080dff6e4029276f",
+      15
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcoplib",
+      "main",
+      "39511c53f37e309128284b5fd0097cbe3ee721de",
+      1800
+    ],
+    [
+      "github",
+      "MetaX-MACA/mcpy",
+      "2.1.9-maca",
+      "c273c920f2884d4defd18df42f69e0e03ffe214c",
+      1050
+    ],
+    [
+      "github",
+      "MetaX-MACA/metax-ai4s",
+      "main",
+      "64b80b11030a9d7c4cb5bbca245e5f11a01e300e",
+      2
+    ],
+    [
+      "github",
+      "MetaX-MACA/metax-lifescience-toolkit",
+      "main",
+      "20dac3308b3ac54bb19fbc1d84f90a273c2e9773",
+      141
+    ],
+    [
+      "github",
+      "MetaX-MACA/mmcv",
+      "2.2.0",
+      "807a3b92a8c4911c883f8a3d920ac98436c8eec9",
+      895
+    ],
+    [
+      "github",
+      "MetaX-MACA/modelzoo",
+      "main",
+      "05203e4e512f258df343400b453b31d72abbe873",
+      155
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxCuco",
+      "2.1.9-maca",
+      "a7d19206f21b2e5aa52b8768dc0a129fcd6b241d",
+      78
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxDlrover",
+      "0.4.0-maca",
+      "0a916cd6268a8efe89e83684a4b042fa9a532c9d",
+      754
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxExporter",
+      "main",
+      "99fc48a1c1509e7fc7eefac8d334a7f0547adb0b",
+      45
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxFIO",
+      "main",
+      "94901440125d892131a4e41cd3967d13a6ebd043",
+      407
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxJitify",
+      "jitify2",
+      "2d79aa343fe4ab0252d7a3e3f53f51ad78f2d0fc",
+      19
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxNumbax",
+      "2.1.9-maca",
+      "ed64f03c9e663f4819b700abd50ad40537200f39",
+      931
+    ],
+    [
+      "github",
+      "MetaX-MACA/mxRmmx",
+      "2.1.9-maca",
+      "db28ba47de810bfa99148f43a8ddff5915870cc5",
+      181
+    ],
+    [
+      "github",
+      "MetaX-MACA/op_optimization",
+      "master",
+      "67875de0d2f159f7380ad6471a34bf8c6551a8f1",
+      6
+    ],
+    [
+      "github",
+      "MetaX-MACA/opencv",
+      "main",
+      "",
+      1
+    ],
+    [
+      "github",
+      "MetaX-MACA/opencv_contrib",
+      "4.12.0",
+      "24d19b3635ac6cadc80625729169b3c825f010f6",
+      2730
+    ],
+    [
+      "github",
+      "MetaX-MACA/ppl.llm.serving",
+      "2.20.2",
+      "32a371acb703b71f8b5d983b39188264365ef838",
+      3276
+    ],
+    [
+      "github",
+      "MetaX-MACA/pymxsml",
+      "main",
+      "001080bc04a6307df3e2263ae5ce33a534e4a2cd",
+      10
+    ],
+    [
+      "github",
+      "MetaX-MACA/sglang",
+      "release/v1.0.0",
+      "6cbf08f726a97924f9c5f486799ca991dd297d46",
+      12300
+    ],
+    [
+      "github",
+      "MetaX-MACA/simple-jenkins-githubaction",
+      "main",
+      "0da90053f3e389d520ded677b07d29ff9a4f3ddb",
+      5
+    ],
+    [
+      "github",
+      "MetaX-MACA/tensorflow",
+      "main",
+      "fd95ceeb063d2d499968136daa87e8125b0d7fbb",
+      2
+    ],
+    [
+      "github",
+      "MetaX-MACA/vLLM-metax",
+      "master",
+      "015600b33b75b4fd0f664b898228e075334ea686",
+      1505
+    ],
+    [
+      "github",
+      "MetaX-MACA/verl-metax",
+      "main",
+      "b39f7ce49014b605369344287896849a8457a76f",
+      101
+    ],
+    [
+      "github",
+      "MetaX-MACA/vllm-omni-metax",
+      "main",
+      "c5cf4bad36c7d51b1ae3ba7e5ce731e0f8f716eb",
+      86
+    ],
+    [
+      "github",
+      "bytedance-seed/triton-distributed",
+      "main",
+      "5faca681ba50fd6ac5fc7e99db6b885cdd0add2b",
+      1324
+    ],
+    [
+      "github",
+      "tile-ai/tilelang-metax",
+      "dev",
+      "91534289b2161578109f2b647c08acfcc9b271e8",
+      2146
+    ],
+    [
+      "official",
+      "",
+      "3.10.3",
+      "",
+      54
+    ],
+    [
+      "official",
+      "",
+      "3.8.0.x",
+      "",
+      16
+    ],
+    [
+      "official",
+      "",
+      "4.0.1",
+      "",
+      19
+    ],
+    [
+      "official",
+      "",
+      "4.0.2",
+      "",
+      8
+    ]
+  ],
+  "recovery": "Resumed before batches 2 and 3 from checked pre-batch databases. Original config matched; incomplete staging data excluded.",
+  "verification": {
+    "offline_tests": 122,
+    "queries": 28,
+    "operator_guide_topics": 18,
+    "repository_checks": [
+      {
+        "repository": "bytedance-seed/triton-distributed",
+        "id": "github:01fa28437d406494a5e4d8fb4cb887c638d0ca38cc18ff7dc0cf8169fa32008f",
+        "path": "build_scm.sh",
+        "revision": "5faca681ba50fd6ac5fc7e99db6b885cdd0add2b",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "build_scm.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/3FS",
+        "id": "github:7db159bade48b010c349b6d855b88e6ee3f7182ad873a33000fb9bb671e76c75",
+        "path": "setup.py",
+        "revision": "c450ee0cf7b422c53337d585a314c7a6b66405ff",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/AI4S-Framework",
+        "id": "github:0976dd3aef6291a5133dd73a67be92d799813eb9c4c918f1c5a5e1cf155f59b3",
+        "path": "PINA/Dockerfile",
+        "revision": "765f9ee3735a225681bd2fc938807a42865c3246",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "PINA/Dockerfile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/AIModels",
+        "id": "github:09e7c41c7da8bed92f30dc6f9b57d7197bc3a0f0cc5d12565e64ca34667522ed",
+        "path": "Kimi/sglang_scripts/launch_servers.sh",
+        "revision": "e0675295f7b6c8f77f9f015bdf83ba59263b2b00",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Kimi/sglang_scripts/launch_servers.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/Autonomous_Driving_Simulation",
+        "id": "github:d61be4536667eacd61eeea0e6899ef30b78a211ddd47d1b4caba78d0266eb6ba",
+        "path": "SceneEdit/run_qwen.sh",
+        "revision": "700c4c6f2a19f3e3ece7095fe3f7f9ca0577813f",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "SceneEdit/run_qwen.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/CV-CUDA",
+        "id": "github:4c96c5d75b1bda2a90bbb2fce4495ff09de4c4d04aef3bf00a00ba0bea8e0ef8",
+        "path": "env.sh",
+        "revision": "7d46c5b85a48b37dcd91cf3549284ae464f7d301",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "env.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/DeepEP",
+        "id": "github:ca165a7f07cd5a64728499f51402fd31e03a830be2404ded57b2e3c068fff5da",
+        "path": "setup.py",
+        "revision": "3885404ffb31a3d9cbd238aa1a366408881bb069",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/DocFlowAI",
+        "id": "github:7f5e7766af5ab008f2edba77397db7b08c85fdd2143ffe3f769b0848b8ea5812",
+        "path": "diff.txt",
+        "revision": "ffa0c17b2b9301ed4981efdc52fa8ed02a4f0280",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "diff.txt",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/EarthScience",
+        "id": "github:22ffae82e526e692af46e5da3c2a1e37a7766a305c20db387e494c9ff8b2d3a0",
+        "path": "ocean/XiHe/Dockerfile",
+        "revision": "8a629babc0042c8abc12f47386ea4e1f9f489906",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "ocean/XiHe/Dockerfile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/Embodied_AI_Simulation",
+        "id": "github:5ce7e7a8991d4024dcfaa231d9d832785c8bf3c641124aeee3be8a79c57f347e",
+        "path": "Go1/requirements.txt",
+        "revision": "fd1c3618c428dba546d0819c6e5cd96412b6dc92",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Go1/requirements.txt",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/fio",
+        "id": "github:9c78c1e296c9de46dc8d228fde813ce175a82b08d524b13760a50b85496755b4",
+        "path": "err.h",
+        "revision": "aadd05103f696888ecbcbe16e91d227052d32fe7",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "err.h",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/flashattn",
+        "id": "github:556565c5af84a433b3edd68e8c02fc2a21ef46c62e70d88156c31bc516b6be43",
+        "path": "Makefile",
+        "revision": "8f279843ce18cb5c1c9e695267e28060d0b6273c",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Makefile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/FlashMLA",
+        "id": "github:6ac663312ec7bdb9b65222a87168fd0e84f8ef369deb1fc5763a39e39175cfa5",
+        "path": "setup.py",
+        "revision": "b246af19465084b1a97d4de480c3ea0c1b356e4c",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/GeoScience",
+        "id": "github:b54aa6e0012c6c1e248d072e1cc8f828e000ecd259ac265674ded3ed2625f459",
+        "path": "README.md",
+        "revision": "21b741480c04b0cd055efde6d3867a7c18d6b7f2",
+        "content_kind": "documentation",
+        "repository_status": null,
+        "query": "GeoScience",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/go-mxsml",
+        "id": "github:cfd7060b6c67628f3cf25bc33178f840730eb5801405c9b26f066db16925f357",
+        "path": "Makefile",
+        "revision": "a68fddadc6c24c1de3bb4c2b5cfdd8e926168ec2",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Makefile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/goutils",
+        "id": "github:7fa4af6411e8dbb9e627c13ffd1b8fbf4c4d10d1ce646dbc3e3663d54335ea63",
+        "path": "appfs/fs.go",
+        "revision": "126b07f3969b043b288e1bd2527f61a0b43029d1",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "appfs/fs.go",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/gpuBenchmark",
+        "id": "github:ed8d5c39911221e9a7176416d02f1a780f1aef136241fa8c5b0776a3b84b0d45",
+        "path": "requirements.txt",
+        "revision": "c036397faf50b02173820f4ceba61771c473c181",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "requirements.txt",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/hpc_warp",
+        "id": "github:01eb5ee171b8062eca1be9680dff91c8a7d11eee7a7870327ab53551995d332f",
+        "path": "setup.py",
+        "revision": "31e8a0fc28a8341e9897876f6c7c52034e54abe0",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/LifeScience",
+        "id": "github:c29c8d38b4cbc7621c5d82c913e6eecd0e272680c5cf620bcd33dd03e783a652",
+        "path": "ESM3/Dockerfile",
+        "revision": "1bfa13e3dde50c2b9881cc4563f28f311feba177",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "ESM3/Dockerfile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/LMCache",
+        "id": "github:80cea662a5a3178e90b18340cf950fd3bfc53e83f9b3ceeee4322ba020849c29",
+        "path": "setup.py",
+        "revision": "f08bf165d8f3ff7fc87e3f10d946bf283bccea67",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/maca-samples",
+        "id": "github:750c5a84e756eeb2742a783de372689296ced065d5c1c6a9a5c8fe4289730729",
+        "path": "Common/param.h",
+        "revision": "e6de14cc4d9248768d066a1475450ed7705fd766",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Common/param.h",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/Materials",
+        "id": "github:8637dd19e1ee9b95e1d9414be85857fb296195f2e4b36935e2e0d228f09b2fe3",
+        "path": "MatterSim/LICENSE.txt",
+        "revision": "6a16d92de2c5be6b95d0ca3eb8685356f24a3951",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "MatterSim/LICENSE.txt",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcApex",
+        "id": "github:a8b9993f1910c9accc37d0f9a21def52d0139b9ead94ec548d9e18d69ac6c390",
+        "path": "setup.py",
+        "revision": "661cf0c448846cc8df015e5b5470f94e0f57596c",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcAudio",
+        "id": "github:1762d89079518353350876d4ae35f156a41428c13d9108cbf9673174f6c45e27",
+        "path": "mypy.ini",
+        "revision": "8c1434272e959e10a16755086611e8fb1eb97f56",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "mypy.ini",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mccl-nccl",
+        "id": "github:f9e43f8b49a1edad68a8bf23ff89fd6f5f9477d4c936d0d6bbc553e4b0e93881",
+        "path": "build.sh",
+        "revision": "157bc6bb8bc7dd74fb560cd66932356e927e2834",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "build.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mccl_tests",
+        "id": "github:8766df963acc4956ad6cf2c5fe8c9c55bdc887e718306825d99cd7e1b5d4b5a2",
+        "path": "mccl.sh",
+        "revision": "1e44d4af1b177f2ab9e23bdd0b393ad757d08f4e",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "mccl.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcdf",
+        "id": "github:4df13b93b9dcf7a2bd1a798a3785ee67c49ef9876e542a5c165e0dfc48cc2a83",
+        "path": "build.sh",
+        "revision": "2506d320cceac4bc7cb269df3c6c2325daa2703e",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "build.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcEigen",
+        "id": "github:102e8bd5c5603359655e56a45a84739052d96f48eaa566d0466e4fcf9e3a97d8",
+        "path": "blas/blas.h",
+        "revision": "9744cce049b0f920e7b9186b3ce64cdf40d93519",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "blas/blas.h",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcFaiss",
+        "id": "github:1ea5371b79f6b51a244dd1f7350ee09c840f718fda3d0b5b7358622291b01599",
+        "path": "faiss/Index.h",
+        "revision": "de1bd6d5a044f1ee2bfc4bd80ec1af79007c7dcb",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "faiss/Index.h",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcfile-python",
+        "id": "github:6e15d3512542c4fd2cc66e6455ef0c955be84402951fa8e7145f4f60af52e5d3",
+        "path": "setup.py",
+        "revision": "73c2d215ee417b68810e1426080dff6e4029276f",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/McFlashInfer",
+        "id": "github:55c6c2d8d4a7f4f190b0a0de1686698077b0b37d37b131867d2b10b2e99851f7",
+        "path": "clean.sh",
+        "revision": "4d23f89fab846c48f40dc096a90fcb2b3ea3e006",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "clean.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcFlashMLA",
+        "id": "github:997b7fc238dec8ce387996076e2cc43e16e162be675496e733650d96a4d1d018",
+        "path": "setup.py",
+        "revision": "c2dbf6e9328f839b96970662e6ec379b6d79d6c8",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcoplib",
+        "id": "github:91de924ef3b5bada7ffe6f7217487b71eb461887b5cfd376840e11f92b53d5a3",
+        "path": "env.sh",
+        "revision": "39511c53f37e309128284b5fd0097cbe3ee721de",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "env.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcpy",
+        "id": "github:4b2207d38ad2101f2ad185c25ab55086bd316aed60ee2ab65dc29bd2080cf682",
+        "path": "setup.py",
+        "revision": "c273c920f2884d4defd18df42f69e0e03ffe214c",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcPytorch",
+        "id": "github:a6dddc83db7493f6dabea3896065857d4c08aa99ff36131bb7d35f4792534b66",
+        "path": "Makefile",
+        "revision": "b3db5eed6a6e330133cd3d4b173f8da392aa6bcb",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Makefile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcSolver",
+        "id": "github:c7b385998c8bdf580067952631f6d57d2c9cc90ec5845f38fed3678bcb6c7fa6",
+        "path": "Makefile",
+        "revision": "dcb780f08d24dabe53c877c20c14c3869b42900b",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Makefile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcSparse",
+        "id": "github:037466aa9c3fd7fd24d7be090d7770af5e8f5b20e621b144cb9bfdf59f43303a",
+        "path": "Makefile",
+        "revision": "d4639412981e3d889e30d12928443813f62a6667",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Makefile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcTlass",
+        "id": "github:49a50e53dbd024ecd955b90f93cddaeb8e6fd902799ace177bc451f9dedb1889",
+        "path": "LICENSE.txt",
+        "revision": "3d125cdd2ae265d6f76c5f5ac3d2cadcd2bfb47d",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "LICENSE.txt",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcTriton",
+        "id": "github:36888011b08bd389a4ab8b91108310c5da906e4c65b03f05287b87fd984d50a1",
+        "path": "docs/conf.py",
+        "revision": "7dd407c26568fceaca44cb894138e5202d369805",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "docs/conf.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcTVM",
+        "id": "github:51be9b039952b5ef3c13cde21de42cf252a93c27025afdba595c2813fdcce85b",
+        "path": ".asf.yaml",
+        "revision": "f289b769f7ec6723695d2bcc0f9d56629392837a",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": ".asf.yaml",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcVision",
+        "id": "github:b29c4a17a0a2332b4a921fce2abbbd91076ac5e828674f365e0b53d36682d685",
+        "path": "mypy.ini",
+        "revision": "44122aeb76f05303f0b766e8914b327c2214c1b3",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "mypy.ini",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mcXformer",
+        "id": "github:efd63f776de528b771eb25347399fffb2d2d985866d8074af73138e3c3efe4b7",
+        "path": "setup.py",
+        "revision": "aef88de756194e077460a1c8b8b341baa429259a",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/MedicalImage",
+        "id": "github:2069bf2ac9f957aa7e50e215a48250e9394e4624a511f77a7be068ca3519abba",
+        "path": "MONAI/Dockerfile",
+        "revision": "59e6f8654aca65b65d3e97949328398347cd0719",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "MONAI/Dockerfile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/metax-ai4s",
+        "id": "github:411d341906ae6c72e40a3f81d45fcc480b1fdd1dd9b15ee45bf464be84ab9d22",
+        "path": "README.md",
+        "revision": "64b80b11030a9d7c4cb5bbca245e5f11a01e300e",
+        "content_kind": "documentation",
+        "repository_status": null,
+        "query": "AI4S · 沐曦开发者社区",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/metax-lifescience-toolkit",
+        "id": "github:47ce187a144ef5e0c6075e9be4af94ec5f1c6d63c010160ca4f9c51ca4aa2d68",
+        "path": "mim-skills/boltz2-mim/evals/evals.json",
+        "revision": "20dac3308b3ac54bb19fbc1d84f90a273c2e9773",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "mim-skills/boltz2-mim/evals/evals.json",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/MetaX-MACA.github.io",
+        "id": "github:578d6bb0c14047a72995dd36f0b1d1d5c85c641a6b3b72d1990c278bb440870e",
+        "path": "",
+        "revision": "",
+        "content_kind": "repository_metadata",
+        "repository_status": "empty",
+        "query": "MetaX-MACA/MetaX-MACA.github.io",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mmcv",
+        "id": "github:a6cedf641fd0f11940425fdf13bf3e5e7b9af62c6a93039be1a03d03804e392f",
+        "path": "env.sh",
+        "revision": "807a3b92a8c4911c883f8a3d920ac98436c8eec9",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "env.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/modelzoo",
+        "id": "github:30e5818773eed6762edf2518860a017bbe43bbfd1386af0197358de8e26b3924",
+        "path": "openmodels/run.sh",
+        "revision": "05203e4e512f258df343400b453b31d72abbe873",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "openmodels/run.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/Mooncake",
+        "id": "github:849c39f27796d554ff715627274f90f0a39adff8965ca6b9aca4ee08dbee9637",
+        "path": ".typos.toml",
+        "revision": "3e626f202eeeabf6ee542f43f07e2e9b1f43068b",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": ".typos.toml",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mxCuco",
+        "id": "github:1652a2651f59bb82b6bcbfddf3db58655f4a950a9eea2a6b1df2832cc7b67fc1",
+        "path": "CMakeLists.txt",
+        "revision": "a7d19206f21b2e5aa52b8768dc0a129fcd6b241d",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "CMakeLists.txt",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/MXDeepEP",
+        "id": "github:0ff969f7d9b16f2dc545a5c3af270db4e72f73a078e5e81fdf03cc622a79bbf4",
+        "path": "ibgda.cu",
+        "revision": "5ce9cce6efc06f2596b8f395e5cae3c78494699a",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "ibgda.cu",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mxDlrover",
+        "id": "github:f6d10030491617f6213cd663801eb1aa123d872e12e1569faf7bd9aa8e4e1e00",
+        "path": "setup.py",
+        "revision": "0a916cd6268a8efe89e83684a4b042fa9a532c9d",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mxExporter",
+        "id": "github:d0f70ceb15111cfddcd261b4e83348ae0421c5d2bae2175bcb2452a97a139d99",
+        "path": "Makefile",
+        "revision": "99fc48a1c1509e7fc7eefac8d334a7f0547adb0b",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Makefile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mxFIO",
+        "id": "github:f849dfbc661b6e10ef697dcc18c9c5e17d48d00402396c60db3f988b94478833",
+        "path": "err.h",
+        "revision": "94901440125d892131a4e41cd3967d13a6ebd043",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "err.h",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mxJitify",
+        "id": "github:97ec87724200c00fd27917b1d658abfbec4cb93aacf9698552bf856d59349aef",
+        "path": "Makefile",
+        "revision": "2d79aa343fe4ab0252d7a3e3f53f51ad78f2d0fc",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Makefile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mxNumbax",
+        "id": "github:636c2828af0eceb0a097d118515d63bba38f51b8c340027b3bfd81ea1e2bd25f",
+        "path": "mypy.ini",
+        "revision": "ed64f03c9e663f4819b700abd50ad40537200f39",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "mypy.ini",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/mxRmmx",
+        "id": "github:66b2473a2620c4b46269851cec459c977dba47c2cadd3c55c1ab75cdc41d0e97",
+        "path": "build.sh",
+        "revision": "db28ba47de810bfa99148f43a8ddff5915870cc5",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "build.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/Onnxruntime",
+        "id": "github:c509d5fa5321021ab874e6b2ba6fb3762008ed7c5134c6374a85507e17af1bfa",
+        "path": "cmake/external/ppl.nn/cmake/cuda.cmake",
+        "revision": "1acd81ff2d0179530d6428361cdba6429a9df62e",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "cmake/external/ppl.nn/cmake/cuda.cmake",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/op_optimization",
+        "id": "github:75d1489b99fe42e1ee41a2f290f0b390be1b0600e6123d789cb2a2d403051cae",
+        "path": "README.md",
+        "revision": "67875de0d2f159f7380ad6471a34bf8c6551a8f1",
+        "content_kind": "documentation",
+        "repository_status": null,
+        "query": "降低Token 成本，攻坚国产推理生态｜沐曦两大赛题登陆 2026 揭榜挂帅擂台赛，邀青年共破局！",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/opencv",
+        "id": "github:0132fd03929279fe92e1852598f8ae987531a0d2cbc698468403f2dec1e1baba",
+        "path": "",
+        "revision": "",
+        "content_kind": "repository_metadata",
+        "repository_status": "empty",
+        "query": "MetaX-MACA/opencv",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/opencv_contrib",
+        "id": "github:ed6833a2bf22da81af04215e74c6e8c2a069eb382941279c9183169506912eef",
+        "path": ".travis.yml",
+        "revision": "24d19b3635ac6cadc80625729169b3c825f010f6",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": ".travis.yml",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/Physics",
+        "id": "github:c37127adf4109fd4218454986282e254271bb88b82ed58e84fe88bedece9b95d",
+        "path": "Models/GeoPT/Dockerfile",
+        "revision": "c665b627d3da797f7da49087f8c87f2a38f8d3e8",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "Models/GeoPT/Dockerfile",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/ppl.llm.serving",
+        "id": "github:2730c50bc19b4924485fd6b976cfa07af11a0f4a9de94160e642f1129980bdb3",
+        "path": "env.sh",
+        "revision": "32a371acb703b71f8b5d983b39188264365ef838",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "env.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/pymxsml",
+        "id": "github:4dc771c0abd955d324ec48077533ac6c794de49f02f4789cf5ef86a7ec8fa897",
+        "path": "setup.py",
+        "revision": "001080bc04a6307df3e2263ae5ce33a534e4a2cd",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "setup.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/QuickGuide",
+        "id": "github:dca5d78b084ef283f1f15bca1f68838f7684a526f87f64d6a02de410359ec1f5",
+        "path": "README.md",
+        "revision": "2f0de6f75160297464ffeb0d1218f0a35aee9baf",
+        "content_kind": "documentation",
+        "repository_status": null,
+        "query": "QuickGuide",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/sglang",
+        "id": "github:939153f7f3c83d8707faebacca103ff93142a7e111967fac2449f24473b97f25",
+        "path": ".isort.cfg",
+        "revision": "6cbf08f726a97924f9c5f486799ca991dd297d46",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": ".isort.cfg",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/simple-jenkins-githubaction",
+        "id": "github:95cd2c37aa1259100f3f966c57b3ff40bd6d6d82caff063286fbd95d03d1c6de",
+        "path": "main.py",
+        "revision": "0da90053f3e389d520ded677b07d29ff9a4f3ddb",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "main.py",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/tensorflow",
+        "id": "github:dac7534b4b23f71abe023d5a6968ac669e59d42443628e639da5857936438c2d",
+        "path": "README.md",
+        "revision": "fd95ceeb063d2d499968136daa87e8125b0d7fbb",
+        "content_kind": "documentation",
+        "repository_status": null,
+        "query": "tensorflow",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/TileKernels-Metax",
+        "id": "github:44a4377fb7e3e4fd8fb4269df6311e4b7ae62fafd9c95d5fd453ebaf73adb1a4",
+        "path": "pyproject.toml",
+        "revision": "0266ab740980de7dc03a828b8259cd73d100c2eb",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "pyproject.toml",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/TileOPs-Metax",
+        "id": "github:40ac30aa0dc5fe9a8538e9853664bf587729b4f360470abc24203d18af135b16",
+        "path": "MANIFEST.in",
+        "revision": "916221870e092fff9c2219ef7d15f2e52299e141",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "MANIFEST.in",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/verl-metax",
+        "id": "github:740629a32abbe3dafe90e95d2dac7dc5c22b4e19bd330eec467f7a2f9f925dfd",
+        "path": "MANIFEST.in",
+        "revision": "b39f7ce49014b605369344287896849a8457a76f",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "MANIFEST.in",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/VirtualHuman",
+        "id": "github:a43df9cedd0d03a158d562564a18015e0c2b63e4e25c959cc8285a9d6e5d709f",
+        "path": "projects/musepose/requirements.txt",
+        "revision": "b3b17551d007e06441c1a8f22c7c1fc96e5ed411",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "projects/musepose/requirements.txt",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/vLLM-metax",
+        "id": "github:2e8bb0be595bfd527507b649e743da1f76aa0fa30c5327e12c5f909440b4c2a8",
+        "path": "env.sh",
+        "revision": "015600b33b75b4fd0f664b898228e075334ea686",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "env.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "MetaX-MACA/vllm-omni-metax",
+        "id": "github:402626efc7012c0e438a43fcf4a0ebbd194b8e034fd50c9415e6727fe1ac919b",
+        "path": "env.sh",
+        "revision": "c5cf4bad36c7d51b1ae3ba7e5ce731e0f8f716eb",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "env.sh",
+        "search_ok": true,
+        "read_ok": true
+      },
+      {
+        "repository": "tile-ai/tilelang-metax",
+        "id": "github:783359f51cb91a2b85ea2e1ec6e37dd9e84386f9db17dc3c065ee4783c5dd1b0",
+        "path": "src/ir.h",
+        "revision": "91534289b2161578109f2b647c08acfcc9b271e8",
+        "content_kind": "code",
+        "repository_status": null,
+        "query": "src/ir.h",
+        "search_ok": true,
+        "read_ok": true
+      }
+    ],
+    "connected_search": "shmem/mxshmem_bind/pymxshmem/example/run_ring_put.py @ 5faca681ba50fd6ac5fc7e99db6b885cdd0add2b",
+    "connected_total": 65757,
+    "failed": 0,
+    "truncated": false,
+    "partial": false
+  },
+  "audit": "73 public MetaX-MACA repositories plus two external sources. Official catalog: MXSHMEM registration environment note, not SDK documentation. GitHub search: bindings and callers; no standalone MXSHMEM implementation or mcBLASLt GEMM + Communication API manual identified."
+}

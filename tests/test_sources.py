@@ -256,12 +256,23 @@ def test_official_mim_catalog_rejects_http_200_application_error(monkeypatch: py
     assert not store.documents
 
 
-def test_configured_sgldocs_seed_targets_the_latest_publication():
+def test_default_sources_exclude_retired_sgldocs():
     config_path = Path(__file__).parents[1] / "examples" / "sources.json"
     config = json.loads(config_path.read_text(encoding="utf-8"))
-    seeds = config["official"]["seeds"]
-    assert "https://developer.metax-tech.com/llm-inference/sgldocs/latest/getting_started/overview.html" in seeds
-    assert "/llm-inference/sgldocs/latest/" in config["official"]["crawl_path_prefixes"]
+    official = config["official"]
+    host = "https://developer.metax-tech.com"
+    mim = f"{host}/llm-inference/mim/models"
+    retired = "/llm-inference/sgldocs/"
+    assert {f"{host}/doc", mim} <= set(official["seeds"])
+    assert not any(retired in seed for seed in official["seeds"])
+    assert any(repo.lower() in {"sglang", "metax-maca/sglang"} for repo in config["github"]["repositories"])
+
+    base = f"{host}/api/client/document/preview/1484/index.html"
+    page = sources._ParsedPage("Manual", "Manual", (f"{retired}v0.5.14/index.html", "chapter.html", mim))
+    assert list(sources._page_links(page, base, {sources.OFFICIAL_HOST}, official["crawl_path_prefixes"])) == [
+        base.replace("index.html", "chapter.html"),
+        mim,
+    ]
 
 
 def test_github_uses_fixed_commit_and_hash_idempotency(monkeypatch: pytest.MonkeyPatch):
